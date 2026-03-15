@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Links</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{
+font-family:Arial;
+background:#0f172a;
+text-align:center;
+padding:40px;
+color:white;
+}
+h1{
+margin-bottom:30px;
+}
+.link{
+display:block;
+background:#22c55e;
+color:white;
+padding:15px;
+margin:10px;
+border-radius:8px;
+text-decoration:none;
+font-size:18px;
+}
+</style>
+</head>
+<body>
+
+<h1>🔥 My Important Links</h1>
+
+<a class="link" href="https://lotus365exch.world">LOTUS365</a>
+
+<a class="link" href="https://lotus365exch.world">LOTUS365 VIP</a>
+
+<a class="link" href="https://lotus365exch.world">LOTUS365 LOGIN</a>
+
+<a class="link" href="https://betbhai9.name">BETBHAI9</a>
+
+</body>
+</html>
